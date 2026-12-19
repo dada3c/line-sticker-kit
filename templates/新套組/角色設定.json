@@ -1,0 +1,14 @@
+{
+  "name": "角色名稱",
+  "intro": "a one-line English introduction of who the character is",
+  "character": "Fixed English description of the look: body shape, colours, face, proportions, accessories that never change. For a real-person model add: clean-shaven, NO wrinkles, big-head chibi, eye shape.",
+  "style": "Clean bold dark ink outlines, flat cel shading, warm limited palette, minimal shadows.",
+  "caption_style": "LARGE BOLD rounded Traditional Chinese lettering, dark brown with a thick white outline",
+  "background": "transparent",
+  "refs": [
+    {"path": "concepts/concept-A-v1.png", "role": "the approved character design: copy the character's identity, proportions and the rendering style"}
+  ],
+  "looks": {
+    "A": {"desc": "Outfit: describe the default outfit here."}
+  }
+}

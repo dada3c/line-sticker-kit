@@ -1,0 +1,7 @@
+# 你的作品（含真人參考照片、聊天記錄分析）預設不進 git；要公開自己的作品再自行調整
+output/*
+!output/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
+.env
