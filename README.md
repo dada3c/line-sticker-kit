@@ -63,3 +63,5 @@ output/              你的作品放這裡（預設不進 git）
 - 腳本通過尺寸檢查不代表 LINE 會審核通過。
 
 作者：董達達（dada3c）
+
+授權：[MIT](LICENSE)
